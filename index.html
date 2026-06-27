@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="wigth=device-width, initial-scale=1.0">
+        <title>Catálogo de Chochê AK</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <section class="sobre"> <!--Descrição sobre a marca-->
+        <h2>Sobre AK Crochê</h2>
+        <p>
+            A marca Crochê AK produz peças artesanais feitas à mão,
+            personalizável conforme o estilo e preferência de cada cliente,
+            criadas com qualidade e muito carinho carinho.
+        </p>
+        </section>
+
+        <section class="personalizacao"> <!--Responsavel pela evidencia da personalização-->
+        <h2>Peças Personalizadas</h2>
+        <p>
+            As peças são totalmente personalizadas ao seu gosto e necessidades,
+            cores, acabamentos, tamanho, inclusão de acessórios entre outros.
+            As alterações nas peças estão sujeitas a alteração no valor final da encomenda.
+        </p>
+    </section>
+
+        <section class="como-funciona"> <!--Mostra previemante como funciona o catálogo-->
+        <h2>Como Funciona o Catálogo</h2>
+        <div class="passo">
+
+            <div class="passo">
+                <h3>1.Escolha sua peça</h3>
+                <p>Navegue pelo catálogo e escolha o produto que desejar</p>
+            </div>
+
+            <div class="passo">
+                <h3>2.Solicite o atendimento via WhatsApp</h3>
+                <p>Clique no botão de encomendar para ser direcionado ao seu atendimento</p>
+            </div>
+
+            <div class="passo">
+                <h3>3.Personalização da peça</h3>
+                <p>Escolha cores, acabamentos, tamanho, acessorios e detalhes que desejar</p>
+            </div>
+
+            <div class="passo">
+                <h3>4.Receba seu orçamento final</h3>
+                <p>O valor final será informado conforme os detalhes adicionados à peça, caso não haja 
+                    nenhuma alteração o valor será o que está no card
+                </p>
+            </div>
+        </div>
+    </section>
+
+        <script src="script.js"></script>
+
+        <header>
+        <img src="imagens/Logo AK.jpeg" alt="Logo AK" class="logo-topo">
+        <h1>Crochê AK</h1>
+        <p>Peças feitas a mão, com amor</p>
+        </header>
+
+        <section class="filtros">
+            <button onclick="filtrarProdutos('todos')">Todos</button>
+
+            <button onclick="filtrarProdutos('bolsa')">Bolsas</button>
+
+            <button onclick="filtrarProdutos('touca')">Toucas e Gorros</button>
+
+            <button onclick="filtrarProdutos('roupa')">Roupas</button>
+
+            <button onclick="filtrarProdutos('casa')">Casa em Geral </button> <!--Futuras alterações para subCategorias-->
+
+            <button onclick="filtrarProdutos('pelucia')">Amigurumi</button>
+        </section>
+
+        <main class="catalogo">
+            <!--Peça01-->
+            <div class="produto-card bolsa">
+            <img src="imagens/Bolsa para Celular.jpeg" alt="Bolsa para celular" class="produto-img"> <!--revisar-->
+            <div class="produto-informacao">
+                <h3>Bolsa para celular</h3>
+                <p class="descricao">Bolsa porta celular, com fecho de imã</p>
+                <p class="preco">R$ 58,00</p>
+                <button onclick="enviarPedido('Bolsa para celular', '58,00')">Encomendar via WhatsApp</button>
+            </div>
+            </div>
+            
+            <!--Peça02-->
+            <div class="produto-card bolsa">
+            <img src="imagens/Bolsa Grande.jpeg" alt="Bolsa Grande" class="produto-img"> <!--revisar-->
+            <div class="produto-informacao">
+                <h3>Bolsa Grande</h3>
+                <p class="descricao">Bolsa grande forrada, com fecho de imã e alça regulável</p>
+                <p class="preco">R$ 250,00</p>
+                <button onclick="enviarPedido('Bolsa Grande', '250,00')">Encomendar via WhatsApp</button>
+            </div>
+            </div>
+
+            <!--Peça03-->
+            <div class="produto-card bolsa">
+            <img src="imagens/Bolsa Media.jpeg" alt="Bolsa Média" class="produto-img"> <!--revisar-->
+            <div class="produto-informacao">
+                <h3>Bolsa Média</h3>
+                <p class="descricao">Bolsa média, com fecho de imã</p>
+                <p class="preco">R$ 80,00</p>
+                <button onclick="enviarPedido('Bolsa Média', '80,00')">Encomendar via WhatsApp</button>
+            </div>
+            </div>
+
+            <!--Peça04-->
+            <div class="produto-card touca">
+            <img src="imagens/Touca Simples.jpeg" alt="Touca de Lã" class="produto-img"> <!--revisar-->
+            <div class="produto-informacao">
+                <h3>Touca de lã</h3>
+                <p class="descricao">Touca de lã feminina simples, duas cores</p>
+                <p class="preco">R$ 45,00</p>
+                <button onclick="enviarPedido('Touca de lã', '45,00')">Encomendar via WhatsApp</button>
+            </div>
+            </div>
+
+            <!--Peça05-->
+            <div class="produto-card touca">
+            <img src="imagens/Touca Masculina.jpeg" alt="Gorro de Lã" class="produto-img"> <!--revisar-->
+            <div class="produto-informacao">
+                <h3>Gorro de lã</h3>
+                <p class="descricao">Gorro de lã masculino</p>
+                <p class="preco">R$ 50,00</p>
+                <button onclick="enviarPedido('Gorro de lã', '50,00')">Encomendar via WhatsApp</button>
+            </div>
+            </div>
+
+            <!--Peça06-->
+            <div class="produto-card touca">
+            <img src="imagens/Touca com Pompom.jpeg" alt="Touca de lã com pompom" class="produto-img"> <!--revisar-->
+            <div class="produto-informacao">
+                <h3>Touca de lã com pompom</h3>
+                <p class="descricao">Touca de lã com pompom, duas cores</p>
+                <p class="preco">R$ 95,00</p>
+                <button onclick="enviarPedido('Touca de lã com pompom', '95,00')">Encomendar via WhatsApp</button>
+            </div>
+            </div>
+
+            <!--Peça07-->
+            <div class="produto-card bolsa">
+            <img src="imagens/Bolsa Media com Pingente.jpeg" alt="Bolsa Média com Zíper" class="produto-img"> <!--revisar--> 
+            <div class="produto-informacao">
+                <h3>Bolsa Média com Zíper</h3>
+                <p class="descricao">Bolsa média forrada com zíper e adicional de pingente</p>
+                <p class="preco">R$ 170,00</p>
+                <button onclick="enviarPedido('Bolsa Média com Zíper', '170,00')">Encomendar via WhatsApp</button>
+            </div>
+            </div>
+        </main>
+
+        
+
+        <footer>
+            <h3>Crochê AK</h3>
+
+            <p>
+                Catálogo digital desenvolvido para divulgação de produtos artesanais feito à mão.
+            </p>
+
+            <p>
+                Instagram:
+            <a href="https://www.instagram.com/croche_ak?igsh=YWg0Y3ZlZWdvZDRt" target="_blank">
+                @croche_ak
+            </a>
+            </p>
+
+            <p>E-mail: anafranck64@gmail.com</p>
+
+            <p>Atendimento e pedidos</p>
+
+            <p>&copy; 2026 Croche_ak</p>
+
+        </footer>
+    </body>
+</html>
